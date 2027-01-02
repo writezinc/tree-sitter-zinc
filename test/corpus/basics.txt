@@ -1,0 +1,15 @@
+==================
+Function with a string
+==================
+fn main [] int [
+    io.print 'hi [name]' # say it
+]
+---
+(source_file
+  (function_declaration (identifier))
+  (block)
+  (primitive_type)
+  (block
+    (member (identifier) (identifier))
+    (string (string_content) (interpolation))
+    (comment)))

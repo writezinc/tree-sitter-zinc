@@ -1,0 +1,6 @@
+{
+  "grammars": [{"name": "zinc", "camelcase": "Zinc", "scope": "source.zinc", "path": ".",
+    "file-types": ["zn"], "highlights": "queries/highlights.scm"}],
+  "metadata": {"version": "0.1.0", "license": "MIT", "description": "Tree-sitter grammar for Zinc",
+    "links": {"repository": "https://github.com/writezinc/tree-sitter-zinc"}}
+}
